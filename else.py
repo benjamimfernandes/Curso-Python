@@ -1,4 +1,4 @@
-hora = 21
+hora = 14
 
 if hora < 12:
     print("Bom dia!")

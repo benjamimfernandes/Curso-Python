@@ -7,3 +7,5 @@ notas[1] = 10.0
 notas.append(5.5)
 
 print("Todas as notas:", notas)
+
+
